@@ -194,6 +194,26 @@ class FindDatasetArtifactTest(unittest.TestCase):
         ]
         self.assertEqual(find_dataset_artifact(artifacts, dataset)['id'], 2)
 
+    def test_renamed_weekly_artifacts_prefer_current_config_qualified_name(self) -> None:
+        cases = (
+            ('weekly-kmhv3-xscc-spec06-1.0c',
+             'score-xscc-spec06-1.0c', 'score-custom-spec06'),
+            ('weekly-idealkmhv3-xscc-spec06-1.0c',
+             'score-ideal-xscc-spec06-1.0c', 'score-ideal-custom-spec06'),
+            ('weekly-smt-idealkmhv3-spec17-smt-1.0c',
+             'score-smt-ideal-gcc16-spec17-smt-1.0c', 'score-smt-ideal-custom-spec17'),
+        )
+        for dataset_id, current_name, old_name in cases:
+            with self.subTest(dataset=dataset_id):
+                dataset = DATASET_BY_ID[dataset_id]
+                old = {'id': 1, 'name': old_name}
+                current = {'id': 2, 'name': current_name}
+                self.assertEqual(find_dataset_artifact([old, current], dataset), current)
+                self.assertEqual(
+                    find_dataset_artifact([old, dict(current, expired=True)], dataset),
+                    old,
+                )
+
     def test_legacy_weekly_requires_job_and_unambiguous_timestamps(self) -> None:
         dataset = DATASET_BY_ID['weekly-kmhv3-spec17-1.0c']
         artifact = {'id': 1, 'name': dataset.legacy_artifact_name}
@@ -280,6 +300,7 @@ class FindDatasetJobTest(unittest.TestCase):
             'align_test_spec17 / ',
             'align_test_spec26 / ',
             'perf_test_spec06 / ',
+            'perf_test_spec06_xscc / ',
             'perf_test_spec17 / ',
             'perf_test_spec26 / ',
             'perf_test_spec06_gcc12_dynpf / ',
