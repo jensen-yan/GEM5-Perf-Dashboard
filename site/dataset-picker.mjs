@@ -14,6 +14,7 @@ const FULL_DATASETS = new Set([
   "weekly-idealkmhv3-gcc12-spec06-dynpf-1.0c",
   "weekly-smt-idealkmhv3-gcc12-spec06-smt-1.0c",
   "weekly-kmhv3-xscc-spec06-1.0c",
+  "weekly-idealkmhv3-xscc-spec06-1.0c",
   "weekly-smt-idealkmhv3-spec17-smt-1.0c",
 ]);
 

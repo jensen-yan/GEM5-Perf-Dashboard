@@ -33,15 +33,24 @@ class DatasetConfig:
     archive_subdir: str
     workflow_event: str = "push"
     job_name_prefix: str | None = None
+    artifact_benchmark_type: str | None = None
 
     @property
     def artifact_name(self) -> str:
+        return self.artifact_names[0]
+
+    @property
+    def artifact_names(self) -> tuple[str, ...]:
+        """Config-qualified names, with the current name first."""
         prefix = {
             "kmhv3": "score",
             "idealkmhv3": "score-ideal",
             "smt_idealkmhv3": "score-smt-ideal",
         }[self.config_name]
-        return f"{prefix}-{self.archive_subdir}"
+        archive_name = f"{prefix}-{self.archive_subdir}"
+        if self.artifact_benchmark_type is None:
+            return (archive_name,)
+        return (f"{prefix}-{self.artifact_benchmark_type}", archive_name)
 
     @property
     def legacy_artifact_name(self) -> str:
@@ -243,6 +252,20 @@ DATASETS = [
         archive_subdir="custom-spec06",
         workflow_event="schedule",
         job_name_prefix="align_test_spec06_xscc / ",
+        artifact_benchmark_type="xscc-spec06-1.0c",
+    ),
+    DatasetConfig(
+        id="weekly-idealkmhv3-xscc-spec06-1.0c",
+        label="weekly idealkmhv3 / xscc / SPEC06 1.0c",
+        config_name="idealkmhv3",
+        toolchain="xscc",
+        coverage="1.0c",
+        workflow_name="gem5 Weekly Performance Test",
+        workflow_path=".github/workflows/gem5-ideal-btb-perf-weekly.yml",
+        archive_subdir="custom-spec06",
+        workflow_event="schedule",
+        job_name_prefix="perf_test_spec06_xscc / ",
+        artifact_benchmark_type="xscc-spec06-1.0c",
     ),
     DatasetConfig(
         id="weekly-smt-idealkmhv3-spec17-smt-1.0c",
@@ -255,6 +278,7 @@ DATASETS = [
         archive_subdir="custom-spec17",
         workflow_event="schedule",
         job_name_prefix="smt_test_spec17 / ",
+        artifact_benchmark_type="gcc16-spec17-smt-1.0c",
     ),
     DatasetConfig(
         id="weekly-smt-idealkmhv3-gcc12-spec06-smt-0.3c",
@@ -272,7 +296,7 @@ DATASETS = [
 DATASET_BY_ID = {dataset.id: dataset for dataset in DATASETS}
 DATASETS_BY_ARTIFACT: dict[str, list[DatasetConfig]] = {}
 for dataset in DATASETS:
-    for name in (dataset.artifact_name, dataset.legacy_artifact_name):
+    for name in (*dataset.artifact_names, dataset.legacy_artifact_name):
         DATASETS_BY_ARTIFACT.setdefault(name, []).append(dataset)
 
 _ROW_RE = re.compile(

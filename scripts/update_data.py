@@ -188,12 +188,13 @@ def find_dataset_artifact(
     artifacts: list[dict[str, Any]], dataset: DatasetConfig, job: dict[str, Any] | None = None
 ) -> dict[str, Any] | None:
     # PR #1131 encodes the configuration in the name; no timing inference.
-    current = [
-        artifact for artifact in artifacts
-        if not artifact.get("expired") and artifact.get("name") == dataset.artifact_name
-    ]
-    if current:
-        return current[0] if len(current) == 1 else None
+    for name in dataset.artifact_names:
+        candidates = [
+            artifact for artifact in artifacts
+            if not artifact.get("expired") and artifact.get("name") == name
+        ]
+        if candidates:
+            return candidates[0] if len(candidates) == 1 else None
 
     candidates = [
         artifact for artifact in artifacts
@@ -379,11 +380,13 @@ def collect_run(
     jobs: list[dict[str, Any]] | None = None
     for dataset in datasets:
         job = None
-        has_current = any(
-            artifact.get("name") == dataset.artifact_name and not artifact.get("expired")
+        has_qualified_artifact = any(
+            artifact.get("name") in dataset.artifact_names and not artifact.get("expired")
             for artifact in artifacts
         )
-        if dataset.job_name_prefix and (not has_current or run.get("conclusion") != "success"):
+        if dataset.job_name_prefix and (
+            not has_qualified_artifact or run.get("conclusion") != "success"
+        ):
             if jobs is None:
                 jobs = list_run_jobs(run["id"])
             job = find_dataset_job(jobs, dataset)
