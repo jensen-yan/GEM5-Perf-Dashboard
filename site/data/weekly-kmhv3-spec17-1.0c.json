@@ -5196,6 +5196,362 @@
           "coverage": 1.0
         }
       }
+    },
+    {
+      "run_id": 47246306532,
+      "run_number": 128,
+      "created_at": "2026-12-04T01:46:28Z",
+      "commit": "23ae0fd24d70cf51890d76b8dc7302f9b98f4868",
+      "short_commit": "23ae0fd24d",
+      "commit_url": "https://github.com/OpenXiangShan/GEM5/commit/23ae0fd24d70cf51890d76b8dc7302f9b98f4868",
+      "title": "gem5 Weekly Performance Test",
+      "workflow_url": "https://github.com/OpenXiangShan/GEM5/actions/runs/47246306532",
+      "metrics": {
+        "SPECint avg": 2.430485939975959,
+        "SPECfp avg": 3.426531405011369,
+        "SPEC overall avg": 2.9512217676213024,
+        "perlbench": 2.254,
+        "gcc": 3.205,
+        "mcf": 2.5,
+        "omnetpp": 2.256,
+        "xalancbmk": 2.258,
+        "x264": 2.434,
+        "deepsjeng": 2.109,
+        "leela": 1.697,
+        "exchange2": 6.891,
+        "xz": 1.303,
+        "fp:bwaves": 16.253,
+        "fp:cactuBSSN": 3.02,
+        "fp:namd": 2.63,
+        "fp:parest": 2.812,
+        "fp:povray": 3.155,
+        "fp:lbm": 2.816,
+        "fp:wrf": 2.361,
+        "fp:blender": 2.643,
+        "fp:cam4": 2.725,
+        "fp:imagick": 3.972,
+        "fp:nab": 2.903,
+        "fp:fotonik3d": 5.597,
+        "fp:roms": 2.536
+      },
+      "details": {
+        "perlbench": {
+          "time": 235.434,
+          "ref_time": 1592.0,
+          "score": 2.254,
+          "coverage": 1.0
+        },
+        "gcc": {
+          "time": 147.293,
+          "ref_time": 1416.0,
+          "score": 3.205,
+          "coverage": 1.0
+        },
+        "mcf": {
+          "time": 215.467,
+          "ref_time": 1616.0,
+          "score": 2.5,
+          "coverage": 1.0
+        },
+        "omnetpp": {
+          "time": 193.879,
+          "ref_time": 1312.0,
+          "score": 2.256,
+          "coverage": 1.0
+        },
+        "xalancbmk": {
+          "time": 155.917,
+          "ref_time": 1056.0,
+          "score": 2.258,
+          "coverage": 1.0
+        },
+        "x264": {
+          "time": 239.795,
+          "ref_time": 1751.0,
+          "score": 2.434,
+          "coverage": 1.0
+        },
+        "deepsjeng": {
+          "time": 181.124,
+          "ref_time": 1146.0,
+          "score": 2.109,
+          "coverage": 1.0
+        },
+        "leela": {
+          "time": 325.321,
+          "ref_time": 1656.0,
+          "score": 1.697,
+          "coverage": 1.0
+        },
+        "exchange2": {
+          "time": 126.735,
+          "ref_time": 2620.0,
+          "score": 6.891,
+          "coverage": 1.0
+        },
+        "xz": {
+          "time": 276.235,
+          "ref_time": 1080.0,
+          "score": 1.303,
+          "coverage": 1.0
+        },
+        "fp:bwaves": {
+          "time": 205.662,
+          "ref_time": 10028.0,
+          "score": 16.253,
+          "coverage": 1.0
+        },
+        "fp:cactuBSSN": {
+          "time": 139.734,
+          "ref_time": 1266.0,
+          "score": 3.02,
+          "coverage": 1.0
+        },
+        "fp:namd": {
+          "time": 120.427,
+          "ref_time": 950.0,
+          "score": 2.63,
+          "coverage": 1.0
+        },
+        "fp:parest": {
+          "time": 310.067,
+          "ref_time": 2616.0,
+          "score": 2.812,
+          "coverage": 1.0
+        },
+        "fp:povray": {
+          "time": 246.688,
+          "ref_time": 2335.0,
+          "score": 3.155,
+          "coverage": 1.0
+        },
+        "fp:lbm": {
+          "time": 124.742,
+          "ref_time": 1054.0,
+          "score": 2.816,
+          "coverage": 1.0
+        },
+        "fp:wrf": {
+          "time": 316.261,
+          "ref_time": 2240.0,
+          "score": 2.361,
+          "coverage": 1.0
+        },
+        "fp:blender": {
+          "time": 192.099,
+          "ref_time": 1523.0,
+          "score": 2.643,
+          "coverage": 1.0
+        },
+        "fp:cam4": {
+          "time": 213.921,
+          "ref_time": 1749.0,
+          "score": 2.725,
+          "coverage": 1.0
+        },
+        "fp:imagick": {
+          "time": 208.718,
+          "ref_time": 2487.0,
+          "score": 3.972,
+          "coverage": 1.0
+        },
+        "fp:nab": {
+          "time": 193.227,
+          "ref_time": 1683.0,
+          "score": 2.903,
+          "coverage": 1.0
+        },
+        "fp:fotonik3d": {
+          "time": 232.089,
+          "ref_time": 3897.0,
+          "score": 5.597,
+          "coverage": 1.0
+        },
+        "fp:roms": {
+          "time": 208.881,
+          "ref_time": 1589.0,
+          "score": 2.536,
+          "coverage": 1.0
+        }
+      }
+    },
+    {
+      "run_id": 47296480681,
+      "run_number": 129,
+      "created_at": "2026-12-04T08:19:09Z",
+      "commit": "45ce61a647bef20807f1fdd35eda786bc08c586a",
+      "short_commit": "45ce61a647",
+      "commit_url": "https://github.com/OpenXiangShan/GEM5/commit/45ce61a647bef20807f1fdd35eda786bc08c586a",
+      "title": "gem5 Weekly Performance Test",
+      "workflow_url": "https://github.com/OpenXiangShan/GEM5/actions/runs/47296480681",
+      "metrics": {
+        "SPECint avg": 2.440071119170374,
+        "SPECfp avg": 3.4842074271966994,
+        "SPEC overall avg": 2.984299958045743,
+        "perlbench": 2.256,
+        "gcc": 3.204,
+        "mcf": 2.594,
+        "omnetpp": 2.26,
+        "xalancbmk": 2.257,
+        "x264": 2.433,
+        "deepsjeng": 2.11,
+        "leela": 1.697,
+        "exchange2": 6.889,
+        "xz": 1.303,
+        "fp:bwaves": 19.324,
+        "fp:cactuBSSN": 3.021,
+        "fp:namd": 2.63,
+        "fp:parest": 2.813,
+        "fp:povray": 3.156,
+        "fp:lbm": 2.815,
+        "fp:wrf": 2.365,
+        "fp:blender": 2.641,
+        "fp:cam4": 2.729,
+        "fp:imagick": 3.972,
+        "fp:nab": 2.905,
+        "fp:fotonik3d": 5.882,
+        "fp:roms": 2.513
+      },
+      "details": {
+        "perlbench": {
+          "time": 235.232,
+          "ref_time": 1592.0,
+          "score": 2.256,
+          "coverage": 1.0
+        },
+        "gcc": {
+          "time": 147.307,
+          "ref_time": 1416.0,
+          "score": 3.204,
+          "coverage": 1.0
+        },
+        "mcf": {
+          "time": 207.654,
+          "ref_time": 1616.0,
+          "score": 2.594,
+          "coverage": 1.0
+        },
+        "omnetpp": {
+          "time": 193.532,
+          "ref_time": 1312.0,
+          "score": 2.26,
+          "coverage": 1.0
+        },
+        "xalancbmk": {
+          "time": 155.955,
+          "ref_time": 1056.0,
+          "score": 2.257,
+          "coverage": 1.0
+        },
+        "x264": {
+          "time": 239.849,
+          "ref_time": 1751.0,
+          "score": 2.433,
+          "coverage": 1.0
+        },
+        "deepsjeng": {
+          "time": 181.06,
+          "ref_time": 1146.0,
+          "score": 2.11,
+          "coverage": 1.0
+        },
+        "leela": {
+          "time": 325.256,
+          "ref_time": 1656.0,
+          "score": 1.697,
+          "coverage": 1.0
+        },
+        "exchange2": {
+          "time": 126.763,
+          "ref_time": 2620.0,
+          "score": 6.889,
+          "coverage": 1.0
+        },
+        "xz": {
+          "time": 276.233,
+          "ref_time": 1080.0,
+          "score": 1.303,
+          "coverage": 1.0
+        },
+        "fp:bwaves": {
+          "time": 172.976,
+          "ref_time": 10028.0,
+          "score": 19.324,
+          "coverage": 1.0
+        },
+        "fp:cactuBSSN": {
+          "time": 139.71,
+          "ref_time": 1266.0,
+          "score": 3.021,
+          "coverage": 1.0
+        },
+        "fp:namd": {
+          "time": 120.416,
+          "ref_time": 950.0,
+          "score": 2.63,
+          "coverage": 1.0
+        },
+        "fp:parest": {
+          "time": 309.976,
+          "ref_time": 2616.0,
+          "score": 2.813,
+          "coverage": 1.0
+        },
+        "fp:povray": {
+          "time": 246.593,
+          "ref_time": 2335.0,
+          "score": 3.156,
+          "coverage": 1.0
+        },
+        "fp:lbm": {
+          "time": 124.793,
+          "ref_time": 1054.0,
+          "score": 2.815,
+          "coverage": 1.0
+        },
+        "fp:wrf": {
+          "time": 315.688,
+          "ref_time": 2240.0,
+          "score": 2.365,
+          "coverage": 1.0
+        },
+        "fp:blender": {
+          "time": 192.226,
+          "ref_time": 1523.0,
+          "score": 2.641,
+          "coverage": 1.0
+        },
+        "fp:cam4": {
+          "time": 213.652,
+          "ref_time": 1749.0,
+          "score": 2.729,
+          "coverage": 1.0
+        },
+        "fp:imagick": {
+          "time": 208.725,
+          "ref_time": 2487.0,
+          "score": 3.972,
+          "coverage": 1.0
+        },
+        "fp:nab": {
+          "time": 193.116,
+          "ref_time": 1683.0,
+          "score": 2.905,
+          "coverage": 1.0
+        },
+        "fp:fotonik3d": {
+          "time": 220.85,
+          "ref_time": 3897.0,
+          "score": 5.882,
+          "coverage": 1.0
+        },
+        "fp:roms": {
+          "time": 210.811,
+          "ref_time": 1589.0,
+          "score": 2.513,
+          "coverage": 1.0
+        }
+      }
     }
   ]
 }
