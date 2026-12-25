@@ -6086,6 +6086,184 @@
           "coverage": 1.0
         }
       }
+    },
+    {
+      "run_id": 51653797980,
+      "run_number": 133,
+      "created_at": "2026-12-24T19:34:12Z",
+      "commit": "08848bfa53e42ed72404ea34073a26e492348056",
+      "short_commit": "08848bfa53",
+      "commit_url": "https://github.com/OpenXiangShan/GEM5/commit/08848bfa53e42ed72404ea34073a26e492348056",
+      "title": "gem5 Weekly Performance Test",
+      "workflow_url": "https://github.com/OpenXiangShan/GEM5/actions/runs/51653797980",
+      "metrics": {
+        "SPECint avg": 2.4457756817364897,
+        "SPECfp avg": 3.512426125926436,
+        "SPEC overall avg": 3.0009825492085835,
+        "perlbench": 2.273,
+        "gcc": 3.298,
+        "mcf": 2.582,
+        "omnetpp": 2.2,
+        "xalancbmk": 2.284,
+        "x264": 2.452,
+        "deepsjeng": 2.117,
+        "leela": 1.697,
+        "exchange2": 6.867,
+        "xz": 1.301,
+        "fp:bwaves": 20.124,
+        "fp:cactuBSSN": 3.098,
+        "fp:namd": 2.63,
+        "fp:parest": 2.812,
+        "fp:povray": 3.147,
+        "fp:lbm": 2.965,
+        "fp:wrf": 2.365,
+        "fp:blender": 2.642,
+        "fp:cam4": 2.718,
+        "fp:imagick": 3.976,
+        "fp:nab": 2.9,
+        "fp:fotonik3d": 5.906,
+        "fp:roms": 2.489
+      },
+      "details": {
+        "perlbench": {
+          "time": 233.467,
+          "ref_time": 1592.0,
+          "score": 2.273,
+          "coverage": 1.0
+        },
+        "gcc": {
+          "time": 143.137,
+          "ref_time": 1416.0,
+          "score": 3.298,
+          "coverage": 1.0
+        },
+        "mcf": {
+          "time": 208.589,
+          "ref_time": 1616.0,
+          "score": 2.582,
+          "coverage": 1.0
+        },
+        "omnetpp": {
+          "time": 198.8,
+          "ref_time": 1312.0,
+          "score": 2.2,
+          "coverage": 1.0
+        },
+        "xalancbmk": {
+          "time": 154.103,
+          "ref_time": 1056.0,
+          "score": 2.284,
+          "coverage": 1.0
+        },
+        "x264": {
+          "time": 238.034,
+          "ref_time": 1751.0,
+          "score": 2.452,
+          "coverage": 1.0
+        },
+        "deepsjeng": {
+          "time": 180.404,
+          "ref_time": 1146.0,
+          "score": 2.117,
+          "coverage": 1.0
+        },
+        "leela": {
+          "time": 325.202,
+          "ref_time": 1656.0,
+          "score": 1.697,
+          "coverage": 1.0
+        },
+        "exchange2": {
+          "time": 127.181,
+          "ref_time": 2620.0,
+          "score": 6.867,
+          "coverage": 1.0
+        },
+        "xz": {
+          "time": 276.671,
+          "ref_time": 1080.0,
+          "score": 1.301,
+          "coverage": 1.0
+        },
+        "fp:bwaves": {
+          "time": 166.108,
+          "ref_time": 10028.0,
+          "score": 20.124,
+          "coverage": 1.0
+        },
+        "fp:cactuBSSN": {
+          "time": 136.214,
+          "ref_time": 1266.0,
+          "score": 3.098,
+          "coverage": 1.0
+        },
+        "fp:namd": {
+          "time": 120.393,
+          "ref_time": 950.0,
+          "score": 2.63,
+          "coverage": 1.0
+        },
+        "fp:parest": {
+          "time": 310.105,
+          "ref_time": 2616.0,
+          "score": 2.812,
+          "coverage": 1.0
+        },
+        "fp:povray": {
+          "time": 247.303,
+          "ref_time": 2335.0,
+          "score": 3.147,
+          "coverage": 1.0
+        },
+        "fp:lbm": {
+          "time": 118.513,
+          "ref_time": 1054.0,
+          "score": 2.965,
+          "coverage": 1.0
+        },
+        "fp:wrf": {
+          "time": 315.762,
+          "ref_time": 2240.0,
+          "score": 2.365,
+          "coverage": 1.0
+        },
+        "fp:blender": {
+          "time": 192.161,
+          "ref_time": 1523.0,
+          "score": 2.642,
+          "coverage": 1.0
+        },
+        "fp:cam4": {
+          "time": 214.502,
+          "ref_time": 1749.0,
+          "score": 2.718,
+          "coverage": 1.0
+        },
+        "fp:imagick": {
+          "time": 208.481,
+          "ref_time": 2487.0,
+          "score": 3.976,
+          "coverage": 1.0
+        },
+        "fp:nab": {
+          "time": 193.418,
+          "ref_time": 1683.0,
+          "score": 2.9,
+          "coverage": 1.0
+        },
+        "fp:fotonik3d": {
+          "time": 219.958,
+          "ref_time": 3897.0,
+          "score": 5.906,
+          "coverage": 1.0
+        },
+        "fp:roms": {
+          "time": 212.785,
+          "ref_time": 1589.0,
+          "score": 2.489,
+          "coverage": 1.0
+        }
+      }
     }
   ]
 }

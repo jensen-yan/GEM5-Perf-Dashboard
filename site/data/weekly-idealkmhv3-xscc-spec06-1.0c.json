@@ -2240,6 +2240,226 @@
           "coverage": 1.0
         }
       }
+    },
+    {
+      "run_id": 51653797980,
+      "run_number": 133,
+      "created_at": "2026-12-24T19:34:12Z",
+      "commit": "08848bfa53e42ed72404ea34073a26e492348056",
+      "short_commit": "08848bfa53",
+      "commit_url": "https://github.com/OpenXiangShan/GEM5/commit/08848bfa53e42ed72404ea34073a26e492348056",
+      "title": "gem5 Weekly Performance Test",
+      "workflow_url": "https://github.com/OpenXiangShan/GEM5/actions/runs/51653797980",
+      "metrics": {
+        "SPECint avg": 25.33899700141238,
+        "SPECfp avg": 29.029089483829058,
+        "SPEC overall avg": 27.441093691089975,
+        "perlbench": 21.974,
+        "bzip2": 11.694,
+        "gcc": 22.117,
+        "mcf": 28.886,
+        "gobmk": 18.852,
+        "hmmer": 24.359,
+        "sjeng": 17.875,
+        "libquantum": 136.581,
+        "h264ref": 26.106,
+        "omnetpp": 21.992,
+        "astar": 13.427,
+        "xalancbmk": 49.38,
+        "fp:bwaves": 45.149,
+        "fp:gamess": 20.791,
+        "fp:milc": 30.544,
+        "fp:zeusmp": 31.875,
+        "fp:gromacs": 14.677,
+        "fp:cactusADM": 35.806,
+        "fp:leslie3d": 31.249,
+        "fp:namd": 17.786,
+        "fp:dealII": 61.088,
+        "fp:soplex": 30.323,
+        "fp:povray": 29.406,
+        "fp:calculix": 17.638,
+        "fp:GemsFDTD": 30.759,
+        "fp:tonto": 23.826,
+        "fp:lbm": 54.364,
+        "fp:wrf": 21.952,
+        "fp:sphinx3": 32.912
+      },
+      "details": {
+        "perlbench": {
+          "time": 148.206,
+          "ref_time": 9770.0,
+          "score": 21.974,
+          "coverage": 1.0
+        },
+        "bzip2": {
+          "time": 275.066,
+          "ref_time": 9650.0,
+          "score": 11.694,
+          "coverage": 1.0
+        },
+        "gcc": {
+          "time": 121.325,
+          "ref_time": 8050.0,
+          "score": 22.117,
+          "coverage": 1.0
+        },
+        "mcf": {
+          "time": 105.242,
+          "ref_time": 9120.0,
+          "score": 28.886,
+          "coverage": 1.0
+        },
+        "gobmk": {
+          "time": 185.479,
+          "ref_time": 10490.0,
+          "score": 18.852,
+          "coverage": 1.0
+        },
+        "hmmer": {
+          "time": 127.675,
+          "ref_time": 9330.0,
+          "score": 24.359,
+          "coverage": 1.0
+        },
+        "sjeng": {
+          "time": 225.638,
+          "ref_time": 12100.0,
+          "score": 17.875,
+          "coverage": 1.0
+        },
+        "libquantum": {
+          "time": 50.568,
+          "ref_time": 20720.0,
+          "score": 136.581,
+          "coverage": 1.0
+        },
+        "h264ref": {
+          "time": 282.564,
+          "ref_time": 22130.0,
+          "score": 26.106,
+          "coverage": 1.0
+        },
+        "omnetpp": {
+          "time": 94.732,
+          "ref_time": 6250.0,
+          "score": 21.992,
+          "coverage": 1.0
+        },
+        "astar": {
+          "time": 174.278,
+          "ref_time": 7020.0,
+          "score": 13.427,
+          "coverage": 1.0
+        },
+        "xalancbmk": {
+          "time": 46.577,
+          "ref_time": 6900.0,
+          "score": 49.38,
+          "coverage": 1.0
+        },
+        "fp:bwaves": {
+          "time": 100.334,
+          "ref_time": 13590.0,
+          "score": 45.149,
+          "coverage": 1.0
+        },
+        "fp:gamess": {
+          "time": 313.922,
+          "ref_time": 19580.0,
+          "score": 20.791,
+          "coverage": 1.0
+        },
+        "fp:milc": {
+          "time": 100.185,
+          "ref_time": 9180.0,
+          "score": 30.544,
+          "coverage": 1.0
+        },
+        "fp:zeusmp": {
+          "time": 95.165,
+          "ref_time": 9100.0,
+          "score": 31.875,
+          "coverage": 1.0
+        },
+        "fp:gromacs": {
+          "time": 162.158,
+          "ref_time": 7140.0,
+          "score": 14.677,
+          "coverage": 1.0
+        },
+        "fp:cactusADM": {
+          "time": 111.247,
+          "ref_time": 11950.0,
+          "score": 35.806,
+          "coverage": 1.0
+        },
+        "fp:leslie3d": {
+          "time": 100.27,
+          "ref_time": 9400.0,
+          "score": 31.249,
+          "coverage": 1.0
+        },
+        "fp:namd": {
+          "time": 150.308,
+          "ref_time": 8020.0,
+          "score": 17.786,
+          "coverage": 1.0
+        },
+        "fp:dealII": {
+          "time": 62.423,
+          "ref_time": 11440.0,
+          "score": 61.088,
+          "coverage": 1.0
+        },
+        "fp:soplex": {
+          "time": 91.68,
+          "ref_time": 8340.0,
+          "score": 30.323,
+          "coverage": 1.0
+        },
+        "fp:povray": {
+          "time": 60.305,
+          "ref_time": 5320.0,
+          "score": 29.406,
+          "coverage": 1.0
+        },
+        "fp:calculix": {
+          "time": 155.91,
+          "ref_time": 8250.0,
+          "score": 17.638,
+          "coverage": 1.0
+        },
+        "fp:GemsFDTD": {
+          "time": 114.981,
+          "ref_time": 10610.0,
+          "score": 30.759,
+          "coverage": 1.0
+        },
+        "fp:tonto": {
+          "time": 137.664,
+          "ref_time": 9840.0,
+          "score": 23.826,
+          "coverage": 1.0
+        },
+        "fp:lbm": {
+          "time": 84.247,
+          "ref_time": 13740.0,
+          "score": 54.364,
+          "coverage": 1.0
+        },
+        "fp:wrf": {
+          "time": 169.613,
+          "ref_time": 11170.0,
+          "score": 21.952,
+          "coverage": 1.0
+        },
+        "fp:sphinx3": {
+          "time": 197.397,
+          "ref_time": 19490.0,
+          "score": 32.912,
+          "coverage": 1.0
+        }
+      }
     }
   ]
 }

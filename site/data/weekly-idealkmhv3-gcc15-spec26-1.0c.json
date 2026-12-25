@@ -4216,6 +4216,205 @@
           "coverage": 1.0
         }
       }
+    },
+    {
+      "run_id": 51653797980,
+      "run_number": 133,
+      "created_at": "2026-12-24T19:34:12Z",
+      "commit": "08848bfa53e42ed72404ea34073a26e492348056",
+      "short_commit": "08848bfa53",
+      "commit_url": "https://github.com/OpenXiangShan/GEM5/commit/08848bfa53e42ed72404ea34073a26e492348056",
+      "title": "gem5 Weekly Performance Test",
+      "workflow_url": "https://github.com/OpenXiangShan/GEM5/actions/runs/51653797980",
+      "metrics": {
+        "SPECint avg": 1.0914045139314712,
+        "SPECfp avg": 1.3435801325483285,
+        "SPEC overall avg": 1.2013026506716133,
+        "stockfish": 0.64,
+        "ntest": 0.978,
+        "sqlite": 1.039,
+        "omnetpp": 1.39,
+        "cpython": 1.789,
+        "gcc": 1.479,
+        "llvm": 1.124,
+        "cppcheck": 1.253,
+        "abc": 1.205,
+        "vpr": 1.257,
+        "gem5": 1.445,
+        "sealcrypto": 0.803,
+        "ns3": 1.26,
+        "zstd": 0.456,
+        "fp:cactus": 0.902,
+        "fp:palm": 1.713,
+        "fp:astcenc": 1.019,
+        "fp:ocio": 1.352,
+        "fp:gmsh": 1.3,
+        "fp:flightdm": 1.416,
+        "fp:fotonik3d": 2.852,
+        "fp:roms": 1.768,
+        "fp:femflow": 1.451,
+        "fp:nest": 1.827,
+        "fp:marian": 0.539,
+        "fp:lbm": 1.228
+      },
+      "details": {
+        "stockfish": {
+          "time": 656.039,
+          "ref_time": 1260.0,
+          "score": 0.64,
+          "coverage": 1.0
+        },
+        "ntest": {
+          "time": 201.8,
+          "ref_time": 592.0,
+          "score": 0.978,
+          "coverage": 1.0
+        },
+        "sqlite": {
+          "time": 169.358,
+          "ref_time": 528.0,
+          "score": 1.039,
+          "coverage": 1.0
+        },
+        "omnetpp": {
+          "time": 116.578,
+          "ref_time": 486.0,
+          "score": 1.39,
+          "coverage": 1.0
+        },
+        "cpython": {
+          "time": 89.232,
+          "ref_time": 479.0,
+          "score": 1.789,
+          "coverage": 1.0
+        },
+        "gcc": {
+          "time": 154.61,
+          "ref_time": 686.0,
+          "score": 1.479,
+          "coverage": 1.0
+        },
+        "llvm": {
+          "time": 150.394,
+          "ref_time": 507.0,
+          "score": 1.124,
+          "coverage": 1.0
+        },
+        "cppcheck": {
+          "time": 95.498,
+          "ref_time": 359.0,
+          "score": 1.253,
+          "coverage": 1.0
+        },
+        "abc": {
+          "time": 126.919,
+          "ref_time": 459.0,
+          "score": 1.205,
+          "coverage": 1.0
+        },
+        "vpr": {
+          "time": 122.289,
+          "ref_time": 461.0,
+          "score": 1.257,
+          "coverage": 1.0
+        },
+        "gem5": {
+          "time": 112.316,
+          "ref_time": 487.0,
+          "score": 1.445,
+          "coverage": 1.0
+        },
+        "sealcrypto": {
+          "time": 222.608,
+          "ref_time": 536.0,
+          "score": 0.803,
+          "coverage": 1.0
+        },
+        "ns3": {
+          "time": 162.121,
+          "ref_time": 613.0,
+          "score": 1.26,
+          "coverage": 1.0
+        },
+        "zstd": {
+          "time": 470.747,
+          "ref_time": 644.0,
+          "score": 0.456,
+          "coverage": 1.0
+        },
+        "fp:cactus": {
+          "time": 317.143,
+          "ref_time": 858.0,
+          "score": 0.902,
+          "coverage": 1.0
+        },
+        "fp:palm": {
+          "time": 256.873,
+          "ref_time": 1320.0,
+          "score": 1.713,
+          "coverage": 1.0
+        },
+        "fp:astcenc": {
+          "time": 274.764,
+          "ref_time": 840.0,
+          "score": 1.019,
+          "coverage": 1.0
+        },
+        "fp:ocio": {
+          "time": 215.686,
+          "ref_time": 875.0,
+          "score": 1.352,
+          "coverage": 1.0
+        },
+        "fp:gmsh": {
+          "time": 117.711,
+          "ref_time": 459.0,
+          "score": 1.3,
+          "coverage": 1.0
+        },
+        "fp:flightdm": {
+          "time": 168.587,
+          "ref_time": 716.0,
+          "score": 1.416,
+          "coverage": 1.0
+        },
+        "fp:fotonik3d": {
+          "time": 135.13,
+          "ref_time": 1156.0,
+          "score": 2.852,
+          "coverage": 1.0
+        },
+        "fp:roms": {
+          "time": 296.986,
+          "ref_time": 1575.0,
+          "score": 1.768,
+          "coverage": 1.0
+        },
+        "fp:femflow": {
+          "time": 337.068,
+          "ref_time": 1467.0,
+          "score": 1.451,
+          "coverage": 1.0
+        },
+        "fp:nest": {
+          "time": 144.714,
+          "ref_time": 793.0,
+          "score": 1.827,
+          "coverage": 1.0
+        },
+        "fp:marian": {
+          "time": 977.061,
+          "ref_time": 1579.0,
+          "score": 0.539,
+          "coverage": 1.0
+        },
+        "fp:lbm": {
+          "time": 155.561,
+          "ref_time": 573.0,
+          "score": 1.228,
+          "coverage": 1.0
+        }
+      }
     }
   ]
 }
