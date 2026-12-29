@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-28T07:37:01.668395+00:00",
+  "generated_at": "2026-12-29T07:50:15.567336+00:00",
   "datasets": [
     {
       "id": "kmhv3-spec06-rva23-novec-gcc16-0.3c",
       "label": "kmhv3 / gcc16 RVA23 no-vector / SPEC06 0.3c",
       "file": "kmhv3-spec06-rva23-novec-gcc16-0.3c.json",
-      "point_count": 185
+      "point_count": 192
     },
     {
       "id": "idealkmhv3-spec06-rva23-novec-gcc16-0.3c",
       "label": "idealkmhv3 / gcc16 RVA23 no-vector / SPEC06 0.3c",
       "file": "idealkmhv3-spec06-rva23-novec-gcc16-0.3c.json",
-      "point_count": 188
+      "point_count": 195
     },
     {
       "id": "kmhv3-gcc15-spec06-0.3c",
@@ -29,7 +29,7 @@
       "id": "smt-idealkmhv3-gcc12-spec06-smt-0.3c",
       "label": "smt_idealkmhv3 / gcc12 / SPEC06 SMT 0.3c",
       "file": "smt-idealkmhv3-gcc12-spec06-smt-0.3c.json",
-      "point_count": 235
+      "point_count": 242
     },
     {
       "id": "idealkmhv3-gcc15-spec06-0.8c",
